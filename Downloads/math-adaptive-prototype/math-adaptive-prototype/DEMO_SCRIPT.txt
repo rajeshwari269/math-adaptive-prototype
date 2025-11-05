@@ -1,0 +1,19 @@
+Demo Video Script (approx. 60–90 seconds)
+
+Hi — I’m [Your Name]. This short demo shows the Math Adventures adaptive learning prototype.
+
+0:00–0:05 — Introduction
+"Hello — this is Math Adventures, a small adaptive learning prototype for children ages 5 to 10."
+
+0:06–0:25 — Start session
+"I enter the learner's name and choose a starting difficulty (Easy, Medium, or Hard)."
+(Show: entering name and selecting Easy)
+
+0:26–0:55 — Adaptive flow in action
+"Watch how the system adjusts difficulty automatically: it tracks correctness and response time for each problem. If the learner answers quickly and correctly, the difficulty increases; if they struggle, it decreases. Here you can see the difficulty change from Easy → Medium → Hard (or vice versa)."
+
+0:56–1:10 — Session summary
+"After the session, the app shows a concise summary: problems attempted, accuracy, average response time, difficulty progression, and a recommended next step."
+
+1:11–1:20 — Closing
+"That's it — the core adaptive logic is rule-based and transparent, making it easy to explain to teachers and parents. The repo link is in the submission. Thank you!"
